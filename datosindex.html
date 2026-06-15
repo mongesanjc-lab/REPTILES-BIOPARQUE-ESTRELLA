@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Datos Curiosos</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial, sans-serif;
+display:flex;
+}
+
+/* MENÚ IZQUIERDO */
+nav{
+width:220px;
+height:100vh;
+background:linear-gradient(to bottom,#2e7d32,#1b5e20);
+padding-top:40px;
+position:fixed;
+}
+
+/* TÍTULO MENÚ */
+.titulo-menu{
+color:white;
+text-align:center;
+margin-bottom:30px;
+font-size:22px;
+}
+
+/* BOTONES */
+nav a{
+display:block;
+margin:15px 20px;
+padding:15px;
+text-decoration:none;
+background:linear-gradient(45deg,#2e7d32,#66bb6a);
+color:white;
+border-radius:30px;
+font-size:18px;
+text-align:center;
+transition:0.4s;
+}
+
+nav a:hover{
+transform:scale(1.08);
+box-shadow:0 0 15px #66bb6a;
+}
+
+/* ACTIVO */
+.activo{
+background:#1b5e20 !important;
+}
+
+/* CONTENIDO */
+.contenido{
+margin-left:220px;
+padding:40px;
+background:#f5e6cc;
+width:100%;
+min-height:100vh;
+overflow:auto;
+}
+
+.contenido h2{
+text-align:center;
+font-size:40px;
+margin-bottom:40px;
+}
+
+/* CUADRICULA */
+.grid{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:40px;
+}
+
+/* CADA REPTIL */
+.reptil{
+text-align:center;
+}
+
+.reptil img{
+width:180px;
+height:180px;
+border-radius:50%;
+object-fit:cover;
+border:4px solid #333;
+}
+
+.reptil h3{
+margin-top:15px;
+}
+
+.reptil ul{
+list-style-type:disc;
+text-align:left;
+display:inline-block;
+}
+</style>
+</head>
+
+<body>
+
+<!-- MENÚ CORREGIDO -->
+<nav>
+
+<h3 class="titulo-menu">Menú</h3>
+
+<a href="tiposindex.html">Tipos</a>
+<a href="fauna endémicaindex.html">Fauna Endémica</a>
+<a href="datosindex.html" class="activo">Datos Curiosos</a>
+
+</nav>
+
+<div class="contenido">
+<h2>DATOS CURIOSOS</h2>
+
+<div class="grid">
+
+<div class="reptil">
+<img src="gec.jpg">
+<h3>Gecko</h3>
+<ul>
+<li>Super agarre: Caminan por techos gracias a vellosidades microscópicas.</li>
+<li>Limpieza: Se lamen los ojos porque no tienen párpados.</li>
+<li>Escapistas: Sueltan la cola si un depredador los atrapa.</li>
+<li>Gritones: Son de los pocos reptiles que emiten sonidos.</li>
+<li>Visión: Ven colores incluso en la oscuridad.</li>
+</ul>
+</div>
+
+<div class="reptil">
+<img src="serp.jpg">
+<h3>Serpiente</h3>
+<ul>
+<li>Huelen con la lengua: La usan para recoger partículas del aire.</li>
+<li>Comida gigante: Sus mandíbulas son elásticas para tragar presas enormes.</li>
+<li>Oídos internos: Sienten las vibraciones del suelo con la mandíbula.</li>
+<li>Ojos abiertos: Nunca parpadean porque tienen escamas transparentes.</li>
+<li>Corazón flexible: Su corazón se mueve de lugar cuando tragan algo grande.</li>
+</ul>
+</div>
+
+<div class="reptil">
+<img src="igua.jpg">
+<h3>Iguana</h3>
+<ul>
+<li>Tercer ojo: Tienen un sensor de luz arriba de la cabeza para detectar sombras.</li>
+<li>Estornudos: Expulsan el exceso de sal por la nariz.</li>
+<li>Nadadoras: Pueden aguantar la respiración bajo el agua hasta una hora.</li>
+<li>Resistentes: Sobreviven a caídas de hasta 15 metros de altura.</li>
+<li>Batería solar: Si no toman sol, no pueden digerir su comida.</li>
+</ul>
+</div>
+
+<div class="reptil">
+<img src="coco.jpg">
+<h3>Cocodrilo</h3>
+<ul>
+<li>Mordida: Tienen fuerza extrema al cerrar, pero muy poca al abrir.</li>
+<li>Lastre: Tragan piedras para pesar más y bucear mejor.</li>
+<li>Piel muy gruesa.</li>
+<li>Lágrimas: Lloran al comer para lubricar sus ojos, no por pena.</li>
+<li>Sexo: El calor del nido decide si nacen machos o hembras.</li>
+</ul>
+</div>
+
+</div>
+</div>
+
+</body>
+</html>

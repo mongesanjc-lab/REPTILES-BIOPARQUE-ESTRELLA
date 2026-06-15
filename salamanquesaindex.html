@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Salamanquesa Pigmea</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial;
+background:#f5f5dc;
+display:flex;
+flex-direction:column;
+align-items:center;
+padding:40px;
+}
+
+.contenido{
+display:flex;
+align-items:center;
+gap:50px;
+max-width:1000px;
+}
+
+img{
+width:300px;
+height:300px;
+border-radius:50%;
+object-fit:cover;
+animation:flotar 3s infinite ease-in-out;
+}
+
+@keyframes flotar{
+0%{transform:translateY(0);}
+50%{transform:translateY(-12px);}
+100%{transform:translateY(0);}
+}
+
+h1{color:#1b5e20;}
+
+.volver{
+margin-top:40px;
+padding:12px 25px;
+background:#2e7d32;
+color:white;
+text-decoration:none;
+border-radius:25px;
+font-weight:bold;
+transition:0.3s;
+}
+
+.volver:hover{
+background:#1b5e20;
+}
+</style>
+</head>
+
+<body>
+
+<div class="contenido">
+
+<img src="salam.jpg">
+
+<div>
+<h1>Salamanquesa Pigmea</h1>
+<p><b>Clasificación:</b> Reptilia.</p>
+<p><b>Orden:</b> Squamata.</p>
+<p><b>Familia:</b> Sphaerodactylidae.</p>
+<p><b>Nombre científico:</b> Lepidoblepharis sanctaemartae.</p>
+<p><b>Población:</b> Vulnerable por pérdida de hábitat.</p>
+<p><b>Conservación:</b> Evitar insecticidas y mantener hojarasca natural en jardines.</p>
+</div>
+
+</div>
+
+<a href="habitatindex.html" class="volver">Volver</a>
+
+</body>
+</html>

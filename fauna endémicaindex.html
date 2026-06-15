@@ -1,0 +1,206 @@
+```html
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Fauna Endémica</title>
+
+<style>
+body{
+margin:0;
+padding:0;
+font-family:Arial, sans-serif;
+display:flex;
+background:#f5e6cc;
+min-height:100vh;
+}
+
+html{
+margin:0;
+padding:0;
+background:#f5e6cc;
+}
+
+/* MENÚ IZQUIERDO */
+.menu-lateral{
+    width:220px;
+    height:100vh;
+    background: linear-gradient(to bottom, #2e7d32, #1b5e20);
+    padding-top:40px;
+    position:fixed;
+}
+
+.menu-lateral h2{
+    text-align:center;
+    color:white;
+    margin-bottom:30px;
+}
+
+/* BOTONES */
+.menu-lateral a{
+    display:block;
+    margin:15px 20px;
+    padding:15px;
+    text-decoration:none;
+    background: linear-gradient(45deg, #2e7d32, #66bb6a);
+    color:white;
+    border-radius:30px;
+    font-size:18px;
+    text-align:center;
+    transition:0.4s;
+}
+
+.menu-lateral a:hover{
+    transform:scale(1.08);
+    box-shadow: 0 0 15px #66bb6a;
+}
+
+/* CONTENIDO */
+.contenido{
+    margin-left:220px;
+    width:100%;
+    background:#f5e6cc;
+    padding:30px;
+}
+
+/* TITULO */
+.titulo{
+    text-align:center;
+    color:#1b5e20;
+    font-size:40px;
+    margin-bottom:40px;
+}
+
+/* GALERÍA */
+.galeria{
+    display:grid;
+    grid-template-columns: repeat(3, 250px);
+    justify-content:center;
+    gap:40px;
+}
+
+/* ANIMALES */
+.animal{
+    text-align:center;
+}
+
+.animal img{
+    width:200px;
+    height:200px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid #2e7d32;
+    transition:0.4s;
+    animation:flotar 3s infinite ease-in-out;
+}
+
+.animal img:hover{
+    transform:scale(1.1);
+}
+
+.nombre{
+    margin-top:10px;
+    font-weight:bold;
+    color:#1b5e20;
+    font-size:20px;
+}
+
+/* ANIMACIÓN */
+@keyframes flotar{
+0%{transform:translateY(0);}
+50%{transform:translateY(-10px);}
+100%{transform:translateY(0);}
+}
+
+/* BOTÓN PROTOCOLOS */
+.protocolos{
+    margin-top:60px;
+    text-align:center;
+}
+
+.protocolos a{
+    display:inline-block;
+    padding:18px 35px;
+    background:linear-gradient(45deg,#2e7d32,#66bb6a);
+    color:white;
+    text-decoration:none;
+    border-radius:40px;
+    font-size:22px;
+    transition:0.4s;
+}
+
+.protocolos a:hover{
+    transform:scale(1.1);
+}
+</style>
+</head>
+
+<body>
+
+<!-- MENÚ -->
+<div class="menu-lateral">
+    <h2>Menú</h2>
+
+    <a href="tiposindex.html">Tipos de reptiles</a>
+    <a href="fauna endémicaindex.html">Fauna Endémica</a>
+    <a href="datosindex.html">Datos curiosos</a>
+</div>
+
+<!-- CONTENIDO -->
+<div class="contenido">
+
+<h1 class="titulo">Fauna Endémica de Michoacán</h1>
+
+<div class="galeria">
+
+<!-- MARIPOSA -->
+<div class="animal">
+<a href="mariposaindex.html">
+<img src="mariposa.jpg">
+</a>
+<div class="nombre">Mariposa Monarca</div>
+</div>
+
+<!-- AVE -->
+<div class="animal">
+<a href="aveindex.html">
+<img src="ave .jpg">
+</a>
+<div class="nombre">Ave Solitaria</div>
+</div>
+
+<!-- TORTUGA -->
+<div class="animal">
+<a href="tortugaindex.html">
+<img src="tortuga.jpg">
+</a>
+<div class="nombre">Tortuga Marina</div>
+</div>
+
+<!-- PEZ -->
+<div class="animal">
+<a href="pezindex.html">
+<img src="pez .jpg">
+</a>
+<div class="nombre">Pez Blanco</div>
+</div>
+
+<!-- ZORRA -->
+<div class="animal">
+<a href="zorraindex.html">
+<img src="zorra .jpg">
+</a>
+<div class="nombre">Zorra Gris</div>
+</div>
+
+</div>
+
+<!-- BOTÓN PROTOCOLOS -->
+<div class="protocolos">
+<a href="protocolosindex.html">Protocolos</a>
+</div>
+
+</div>
+
+</body>
+</html>

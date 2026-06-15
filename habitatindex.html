@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Hábitat</title>
+
+<style>
+
+/* GENERAL */
+body{
+margin:0;
+font-family:Arial, sans-serif;
+display:flex;
+}
+
+/* MENÚ IZQUIERDO */
+nav{
+width:220px;
+height:100vh;
+background:linear-gradient(to bottom,#2e7d32,#1b5e20);
+padding-top:40px;
+position:fixed;
+}
+
+/* TÍTULO DEL MENÚ */
+nav h2{
+color:white;
+text-align:center;
+margin-bottom:30px;
+}
+
+/* BOTONES DEL MENÚ */
+nav a{
+display:block;
+margin:15px 20px;
+padding:15px;
+text-decoration:none;
+background:linear-gradient(45deg,#2e7d32,#66bb6a);
+color:white;
+border-radius:30px;
+font-size:18px;
+text-align:center;
+transition:0.4s;
+}
+
+nav a:hover{
+transform:scale(1.08);
+box-shadow:0 0 15px #66bb6a;
+}
+
+/* BOTÓN ACTIVO */
+.activo{
+background:#1b5e20 !important;
+}
+
+/* CONTENIDO DERECHO */
+.contenido{
+margin-left:220px;
+padding:30px;
+background:#f5f5dc;
+width:100%;
+min-height:100vh;
+}
+
+h1{
+text-align:center;
+color:#1b5e20;
+}
+
+h2{
+color:#2e7d32;
+text-align:center;
+margin-top:40px;
+}
+
+.animales{
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+gap:40px;
+margin-top:30px;
+}
+
+.animal{
+text-align:center;
+}
+
+.animal img{
+width:170px;
+height:170px;
+border-radius:50%;
+object-fit:cover;
+transition:0.4s;
+animation:flotar 3s infinite ease-in-out;
+}
+
+.animal img:hover{
+transform:scale(1.15);
+}
+
+@keyframes flotar{
+0%{transform:translateY(0);}
+50%{transform:translateY(-10px);}
+100%{transform:translateY(0);}
+}
+
+.nombre{
+margin-top:10px;
+font-weight:bold;
+color:#1b5e20;
+}
+
+</style>
+</head>
+
+<body>
+
+<!-- MENÚ -->
+<nav>
+<h2>Menú</h2>
+<a href="tiposindex.html">Tipos</a>
+<a href="habitatindex.html" class="activo">Hábitat</a>
+<a href="datosindex.html">Datos Curiosos</a>
+</nav>
+
+<!-- CONTENIDO -->
+<div class="contenido">
+
+<h1>Fauna Endémica</h1>
+
+<h2>Michoacán</h2>
+<div class="animales">
+
+<div class="animal">
+<a href="mariposaindex.html"><img src="mar.jpg"></a>
+<div class="nombre">Mariposa Monarca</div>
+</div>
+
+<div class="animal">
+<a href="sercasindex.html"><img src="serpi.jpg"></a>
+<div class="nombre">Víbora de Cascabel</div>
+</div>
+
+<div class="animal">
+<a href="tortugaindex.html"><img src="tortu.jpg"></a>
+<div class="nombre">Tortuga Marina</div>
+</div>
+
+<div class="animal">
+<a href="ajoloteindex.html"><img src="ajolot.jpg"></a>
+<div class="nombre">Ajolote Cabeza Chata</div>
+</div>
+
+<div class="animal">
+<a href="salamanquesaindex.html"><img src="salam.jpg"></a>
+<div class="nombre">Salamanquesa Pigmea</div>
+</div>
+
+<div class="animal">
+<a href="tuzaindex.html"><img src="tuzaa.jpg"></a>
+<div class="nombre">Tuza</div>
+</div>
+
+</div>
+
+<h2>Estado de México</h2>
+<div class="animales">
+
+<div class="animal">
+<a href="tepindex.html"><img src="teporin.jpg"></a>
+<div class="nombre">Teporingo</div>
+</div>
+
+<div class="animal">
+<a href="ajoindex.html"><img src="ajolotet.jpg"></a>
+<div class="nombre">Ajolote de Toluca</div>
+</div>
+
+<div class="animal">
+<a href="gorrindex.html"><img src="gorrion.jpg"></a>
+<div class="nombre">Gorrión de los Volcanes</div>
+</div>
+
+<div class="animal">
+<a href="ranaaindex.html"><img src="rana.jpg"></a>
+<div class="nombre">Rana Ladradora</div>
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>

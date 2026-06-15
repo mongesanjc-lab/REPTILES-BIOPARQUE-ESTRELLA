@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Tipos de Reptiles</title>
+
+<style>
+body{ margin:0; font-family: Arial, sans-serif; display:flex; height:100vh; } /* TÍTULO */ h1{ text-align:center; margin-top:30px; font-size:40px; color:#2e7d32; }
+/* TÍTULO */
+h1{
+    text-align:center;
+    margin-top:30px;
+    font-size:40px;
+    color:#2e7d32;
+}
+/* MENÚ IZQUIERDO */
+.menu-lateral{
+    width:220px;
+    height:100vh;
+    background: linear-gradient(to bottom, #2e7d32, #1b5e20);
+    padding-top:40px;
+    position:fixed;
+}
+
+.menu-lateral h2{
+    text-align:center;
+    color:white;
+    margin-bottom:30px;
+}
+
+/* BOTONES */
+.menu-lateral a{
+    display:block;
+    margin:15px 20px;
+    padding:15px;
+    text-decoration:none;
+    background: linear-gradient(45deg, #2e7d32, #66bb6a);
+    color:white;
+    border-radius:30px;
+    font-size:18px;
+    text-align:center;
+    transition:0.4s;
+}
+
+.menu-lateral a:hover{
+    transform:scale(1.08);
+    box-shadow: 0 0 15px #66bb6a;
+}
+
+/* ÁREA DERECHA */
+.contenido{
+    flex:1;
+    background-color:#f5e6cc;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* GALERÍA */
+.galeria{
+    display:grid;
+    grid-template-columns: repeat(2, 220px);
+    gap:40px;
+}
+
+/* CONTENEDOR DE CADA IMAGEN */
+.galeria div{
+    text-align:center;
+    font-weight:bold;
+    color:#2e7d32;
+    transition:0.3s;
+}
+
+.galeria div:hover{
+    transform:scale(1.05);
+}
+
+/* IMÁGENES CIRCULARES */
+.galeria img{
+    width:200px;
+    height:200px;
+    border-radius:50%;
+    object-fit:cover;
+    border:5px solid #2e7d32;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.galeria img:hover{
+    transform:scale(1.1);
+}
+
+/* VENTANA EMERGENTE */
+.popup{
+    display:none;
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.6);
+    justify-content:center;
+    align-items:center;
+}
+
+.popup-contenido{
+    background:white;
+    padding:30px;
+    width:400px;
+    border-radius:15px;
+    text-align:center;
+}
+
+.cerrar{
+    margin-top:15px;
+    padding:8px 15px;
+    background:#2e7d32;
+    color:white;
+    border:none;
+    border-radius:8px;
+    cursor:pointer;
+}
+</style>
+</head>
+
+<body>
+<h1>Tipos</h1>
+<!-- MENÚ LATERAL -->
+<div class="menu-lateral">
+    <h2>Menú</h2>
+ <a href="#">Tipos de reptiles</a>
+    <a href="fauna endémicaindex.html">Fauna Endémica</a>
+    <a href="datosindex.html">Datos curiosos</a>
+</div>
+
+<!-- CONTENIDO -->
+<div class="contenido">
+   
+    <div class="galeria">
+
+        <div>
+            <img src="gecko.jpg" onclick="abrir('gecko')" alt="Gecko">
+            <p>Gecko</p>
+        </div>
+
+        <div>
+            <img src="iguana.jpg" onclick="abrir('iguana')" alt="Iguana">
+            <p>Iguana</p>
+        </div>
+
+        <div>
+            <img src="cocodrilo.jpg" onclick="abrir('cocodrilo')" alt="Cocodrilo">
+            <p>Cocodrilo</p>
+        </div>
+
+        <div>
+            <img src="serpiente.jpg" onclick="abrir('serpiente')" alt="Serpiente">
+            <p>Serpiente</p>
+        </div>
+
+    </div>
+</div>
+
+<!-- POPUP -->
+<div class="popup" id="popup">
+    <div class="popup-contenido">
+        <h2 id="titulo"></h2>
+        <p id="texto"></p>
+        <button class="cerrar" onclick="cerrar()">Cerrar</button>
+    </div>
+</div>
+
+<script>
+function abrir(animal){
+    const popup = document.getElementById("popup");
+    const titulo = document.getElementById("titulo");
+    const texto = document.getElementById("texto");
+
+    if(animal === "gecko"){
+        titulo.innerText = "Gecko";
+        texto.innerText = `El nombre científico del gecko leopardo es Eublepharis macularius. 
+Proviene de la familia Eublepharidae y es nativo de regiones semidesérticas de Oriente Medio.
+
+El género Eublepharis significa verdaderos párpados (eu = verdadero, blepharos = párpado), 
+lo que destaca su capacidad de cerrar los ojos.
+
+Tiene un cuerpo robusto, ligeramente aplanado y ojos grandes con párpados móviles y de hecho cierran los ojos 
+como mecanismo de defensa contra la arena del desierto de donde proceden.`;
+
+    }
+ 
+    if(animal === "iguana"){
+        titulo.innerText = "Iguana";
+        texto.innerText = `El nombre científico de la iguana verde es Iguana iguana. Pertenece a la familia Iguanidae
+y es nativa de zonas tropicales de Centro y Sudamérica, así como del Caribe.
+El nombre Iguana proviene de la palabra taína "iwana". Son animales herbívoros y excelentes nadadores, lo que les permite escapar de depredadores lanzándose al agua.
+Poseen una cresta dorsal de espinas que recorre desde la cabeza hasta la punta de la cola y un "tercer ojo" o glándula pineal en la parte superior de la cabeza, 
+la cual les ayuda a detectar cambios en la luz y regular su temperatura corporal.`;
+    }
+
+    if(animal === "cocodrilo"){
+        titulo.innerText = "Cocodrilo";
+        texto.innerText = `Nombre Científice: Crocodylus moreletil.
+Crocodylus: Deriva del griego krokodellos, que se traduce comúnmente como "gusano de piedra" e "lagarto de piedra. moreletis: fue asignado en honor al naturalista francés Pierre Marie Arthur Morelet (1889-1892), quien descubris la especia
+en México en 1850 esta especie se encuentra distribuida en Guatemala, Belice y México Este especie es de color gris oscuro, tiene bandas oscuras y manchas en el cuerpo, su tamaño promedio
+de 3 a 4.1 metros de largo, su cabeza es aplanada, ancha y triangular, su hocico es corto y redondeado de la punta, con fuerte mandibula, tiene alrededor de 66 a 68 dientes, sus ojos se encuentran rodeados de una mostrana nictitante que le permite ver bajo el ague, su tronco es alongado, con dorso cubierto con placas óseas y su abdomen y lateral se encuentra cubierto con escamus, tienen & patas, las delanteras conformadas por 5 dedos, las traseras con 4 dedos unidos con sentiranas y junto con su cila son utilizadas para nadar.
+Es una especie carnivora, los ejemplares pequeños se alimenta de peces, insectos, caracoles, crustáceos y moluscos, slantres que los adultos consumen mamiferos pequeños, anfibios, aves y/o reptiles, también pueden ser caníbales e incluso comerse sus propias crías.`;
+    }
+
+    if(animal === "serpiente"){
+        titulo.innerText = "Serpiente";
+        texto.innerText = `Nombre Científico: El suborden oficial es Serpentes (a veces denominados científicamente como Ophidia). Etimología a palabra serpiente proviene del latín serpens, serpentis, que es el participio presente del verbo serpĕre, 
+cuyo significado es "arrastrarse" o "reptar"
+Las serpientes son un tipo de reptiles que se caracterizan principalmente por la carencia de patas.Las serpientes son un tipo de reptiles que se caracterizan principalmente por la carencia de patas. 
+Su anatomía, caracterizada por un cuerpo alargado, está preparada para permitir un desplazamiento sin necesidad de extremidades: pueden moverse cómodamente tanto por tierra como por agua. Tienen la piel recubierta de escamas, 
+un esqueleto que les proporciona mucha flexibilidad y una lengua bífida.`;
+    }
+
+    popup.style.display = "flex";
+}
+
+function cerrar(){
+    document.getElementById("popup").style.display = "none";
+}
+</script>
+
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Tuza</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial;
+background:#f5f5dc;
+display:flex;
+flex-direction:column;
+align-items:center;
+padding:40px;
+}
+
+.contenido{
+display:flex;
+align-items:center;
+gap:50px;
+max-width:1000px;
+}
+
+img{
+width:300px;
+height:300px;
+border-radius:50%;
+object-fit:cover;
+animation:flotar 3s infinite ease-in-out;
+}
+
+@keyframes flotar{
+0%{transform:translateY(0);}
+50%{transform:translateY(-12px);}
+100%{transform:translateY(0);}
+}
+
+h1{color:#1b5e20;}
+
+.volver{
+margin-top:40px;
+padding:12px 25px;
+background:#2e7d32;
+color:white;
+text-decoration:none;
+border-radius:25px;
+font-weight:bold;
+transition:0.3s;
+}
+
+.volver:hover{
+background:#1b5e20;
+}
+</style>
+</head>
+
+<body>
+
+<div class="contenido">
+
+<img src="tuzaa.jpg">
+
+<div>
+<h1>Tuza</h1>
+<p><b>Clasificación:</b> Mamífero.</p>
+<p><b>Orden:</b> Rodentia.</p>
+<p><b>Familia:</b> Geomyidae.</p>
+<p><b>Género común:</b> Thomomys o Cratogeomys.</p>
+<p><b>Población:</b> Generalmente estable, algunas subespecies en riesgo.</p>
+<p><b>Conservación:</b> Usar control no letal y barreras naturales en jardines.</p>
+</div>
+
+</div>
+
+<a href="habitatindex.html" class="volver">Volver</a>
+
+</body>
+</html>
